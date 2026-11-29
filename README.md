@@ -1,4 +1,10 @@
-# SmartAI Library – Assignment 3
+
+ group leader : Shahzaib khan
+ group member:Maisam arifi
+ group member: fahim mirzae
+ 
+ 
+ # SmartAI Library – Assignment 3
 
 AI-powered book discovery website built with HTML, CSS and core JavaScript (no frameworks).
 
