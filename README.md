@@ -2,7 +2,14 @@
  group leader : Shahzaib khan
  group member:Maisam arifi
  group member: fahim mirzae
+
+ GITUB REPOSITORY DEPLOYMENT LINK
  
+ https://shahzaib-khan99.github.io/WAD-324-G13-ASS-03/
+
+ Vercel deploynment link
+ 
+ https://wad-324-g13-ass-03.vercel.app
  
  # SmartAI Library – Assignment 3
 
