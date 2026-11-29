@@ -44,12 +44,6 @@ Assignment3/
 - **Part 2:** home search over the whole catalog (`filter()`), sorting (`sort()`), event delegation with `find()`, summaries with `reduce()`.
 - **Part 3:** individual form validation (submit, focus, blur, change, regular expressions, `alert()`).
 
-## Member Contributions
-| Member | Roll No. | Contribution | GitHub Repo URL | Vercel URL |
-|--------|----------|--------------|-----------------|------------|
-| Shahzaib | 028 | Membership form validation, … | _add link_ | _add link_ |
-| Fahim | 063 | Book request form validation, … | _add link_ | _add link_ |
-| Maisam | 056 | Book review form validation, … | _add link_ | _add link_ |
 
-## Bonus
-_Not attempted yet._
+
+
