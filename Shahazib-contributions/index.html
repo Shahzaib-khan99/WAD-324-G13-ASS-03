@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - SmartAI Library</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body data-root="" data-page="index">
+
+
+
+  <main class="main-content">
+    <section class="hero-banner">
+      <span class="badge">AI-Powered Book Discovery</span>
+      <h1 class="hero-title">Find books by need, and enjoy reading.</h1>
+      <p class="hero-subtitle">Tell SmartAI Library what you want to learn or explore, and discover curated books with real covers, study paths, and AI study tools.</p>
+      <!-- Search works on this page: home.js filters the books array and shows results below -->
+      <form id="home-search-form" class="search-box">
+        <span>🔍</span>
+        <input type="text" id="home-search" name="q" class="search-input" autocomplete="off" placeholder="e.g. 'Machine learning, software design, or sci-fi classics'...">
+        <button type="submit" class="btn btn-primary">Explore Books</button>
+      </form>
+      <div class="quick-prompts">
+        <span class="prompt-label">Popular sections:</span>
+        <a href="pages/html/discover.html" class="chip">All Books</a>
+        <a href="pages/html/study-hub.html#assistant" class="chip">Ask AI Assistant</a>
+        <a href="pages/html/study-hub.html#quiz" class="chip">Take a Topic Quiz</a>
+        <a href="pages/html/study-hub.html#dictionary" class="chip">Vocabulary Lookup</a>
+      </div>
+    </section>
+
+    
+    <section class="section-block" id="search-section" hidden>
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Search Results</h2>
+          <p class="section-desc" id="search-info"></p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="clear-search">Clear Search</button>
+      </div>
+      <div class="books-grid" id="search-grid"></div>
+      <h3 class="section-title" id="search-features-title" style="margin: 1.75rem 0 1rem;" hidden>Matching tools &amp; pages</h3>
+      <div class="features-grid" id="search-features"></div>
+      <p class="section-desc" style="margin-top: 1.25rem;">Can't find your book? <a href="https://openlibrary.org" id="openlibrary-link" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">Search it on Open Library &rarr;</a></p>
+    </section>
+
+    <section class="section-block" id="trending-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Trending Books</h2>
+          <p class="section-desc">Top AI-matched books based on reader queries this week.</p>
+        </div>
+        <a href="pages/html/discover.html" class="btn btn-secondary btn-sm">View All Books &rarr;</a>
+      </div>
+
+      
+      <div class="books-grid" id="trending-grid"></div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Explore Platform Features</h2>
+          <p class="section-desc">Navigate directly to any tool across the SmartAI Library.</p>
+        </div>
+      </div>
+
+      
+      <div class="features-grid" id="features-grid"></div>
+    </section>
+  </main>
+<body> 
+
+  <script src="index.js"></script>
+  <script src="pages/js/home.js"></script>
+</body>
+</html>
