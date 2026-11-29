@@ -1,0 +1,41 @@
+/* Forms page styles (page-specific) */
+.forms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.form-card {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.form-card:hover {
+    transform: translateY(-4px);
+    border-color: #a5b4fc;
+    box-shadow: var(--shadow-md);
+}
+
+.form-card h3 {
+    font-size: 1.1rem;
+    color: var(--secondary);
+}
+
+.form-card .member {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #4338ca;
+}
+
+.form-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    flex: 1;
+}

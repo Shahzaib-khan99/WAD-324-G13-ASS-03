@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Study Hub - SmartAI Library</title>
+  <link rel="stylesheet" href="../../index.css">
+  <link rel="stylesheet" href="../css/study-hub.css">
+</head>
+<body data-root="../../" data-page="study-hub">
+
+  <main class="main-content">
+    <div class="page-header">
+      <span class="badge">AI Study Companion</span>
+      <h1 class="page-title">AI Study Hub</h1>
+      <p class="page-subtitle">Everything you need while reading in one place: ask the AI assistant, test yourself with a quiz, and look up unfamiliar words.</p>
+      <div class="quick-prompts left-align">
+        <span class="prompt-label">Jump to:</span>
+        <a href="#assistant" class="chip">AI Assistant</a>
+        <a href="#quiz" class="chip">Quiz Maker</a>
+        <a href="#dictionary" class="chip">Dictionary</a>
+      </div>
+    </div>
+
+    <!-- ===================== ASSISTANT ===================== -->
+    <section id="assistant" class="section-block hub-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Ask the Library Assistant</h2>
+          <p class="section-desc">Ask for tailored book recommendations, chapter summaries, or study plans. Your question opens directly in an AI chat session.</p>
+        </div>
+      </div>
+
+      <div class="panel ai-highlight-panel">
+        <form action="https://claude.ai/new" method="get" target="_blank">
+          <div class="search-box full-width">
+            <span>💬</span>
+            <input type="text" name="q" class="search-input" placeholder="e.g. Recommend 3 beginner books on distributed systems and explain why..." required>
+            <button type="submit" class="btn btn-primary">Ask AI</button>
+          </div>
+        </form>
+        <div class="quick-prompts left-align">
+          <span class="prompt-label">Try a prompt:</span>
+          <a href="https://claude.ai/new?q=Recommend+a+book+about+building+good+habits+and+summarize+its+key+ideas" target="_blank" class="chip">Habit Building Books</a>
+          <a href="https://claude.ai/new?q=Explain+data+structures+and+algorithms+for+beginners+with+book+suggestions" target="_blank" class="chip">Learn Data Structures</a>
+          <a href="https://claude.ai/new?q=Create+a+4-week+reading+plan+for+Clean+Code+by+Robert+C.+Martin" target="_blank" class="chip">4-Week Reading Plan</a>
+        </div>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h4>1. Book Comparisons</h4>
+          <p>Ask the assistant to compare two books on the same topic so you pick the right difficulty level.</p>
+        </div>
+        <div class="tip-card">
+          <h4>2. Concept Breakdowns</h4>
+          <p>Stuck on a complex chapter? Ask for a plain-English explanation with real-world examples.</p>
+        </div>
+        <div class="tip-card">
+          <h4>3. Custom Study Schedules</h4>
+          <p>Specify how many pages or minutes you have per day to generate a structured reading roadmap.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== QUIZ ===================== -->
+    <section id="quiz" class="section-block hub-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">AI Quiz Maker</h2>
+          <p class="section-desc">Test your understanding of any book or subject. Enter your topic below to generate a 5-question multiple-choice quiz with answers.</p>
+        </div>
+      </div>
+
+      <div class="panel ai-highlight-panel">
+        <form action="https://claude.ai/new" method="get" target="_blank">
+          <div class="search-box full-width">
+            <span>📝</span>
+            <input type="text" name="q" class="search-input" value="Create a 5-question multiple-choice quiz with answers about: " required>
+            <button type="submit" class="btn btn-primary">Create Quiz</button>
+          </div>
+        </form>
+        <div class="quick-prompts left-align">
+          <span class="prompt-label">Instant book &amp; topic quizzes:</span>
+          <a href="https://claude.ai/new?q=Create+a+5-question+multiple-choice+quiz+with+answers+about+Designing+Data-Intensive+Applications" target="_blank" class="chip">Data-Intensive Systems</a>
+          <a href="https://claude.ai/new?q=Create+a+5-question+multiple-choice+quiz+with+answers+about+Clean+Code+principles" target="_blank" class="chip">Clean Code</a>
+          <a href="https://claude.ai/new?q=Create+a+5-question+multiple-choice+quiz+with+answers+about+Atomic+Habits" target="_blank" class="chip">Atomic Habits</a>
+          <a href="https://claude.ai/new?q=Create+a+5-question+multiple-choice+quiz+with+answers+about+Cosmos+by+Carl+Sagan" target="_blank" class="chip">Cosmos &amp; Astronomy</a>
+        </div>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h4>Reinforce Retention</h4>
+          <p>Taking a short quiz right after finishing a chapter significantly improves long-term memory recall.</p>
+        </div>
+        <div class="tip-card">
+          <h4>Identify Knowledge Gaps</h4>
+          <p>Review the answer explanations to spot sections you should revisit on <a href="shelf.html" style="color: var(--primary); font-weight: 600;">My Shelf</a>.</p>
+        </div>
+        <div class="tip-card">
+          <h4>Expand Vocabulary</h4>
+          <p>Encountered unfamiliar terminology in a quiz? Look it up in the <a href="#dictionary" style="color: var(--primary); font-weight: 600;">Vocabulary Dictionary</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DICTIONARY ===================== -->
+    <section id="dictionary" class="section-block hub-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Vocabulary Dictionary</h2>
+          <p class="section-desc">Look up any unfamiliar word while reading via Wiktionary, or review essential literary and academic terms below.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <form action="https://en.wiktionary.org/w/index.php" method="get" target="_blank">
+          <div class="search-box full-width">
+            <span>🔤</span>
+            <input type="text" name="search" class="search-input" placeholder="Enter a word to search its definition, etymology, and usage..." required>
+            <button type="submit" class="btn btn-primary">Look Up Word</button>
+          </div>
+        </form>
+
+        <!-- Dictionary entries are generated by study-hub.js -->
+        <div class="dict-list" id="dict-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../../index.js"></script>
+  <script src="../js/study-hub.js"></script>
+</body>
+</html>
